@@ -73,7 +73,7 @@ Once both servers are running, open your browser and navigate to `http://localho
 
 ### 🔗 Ready to chat with your AI?
 
-[![Get Assistant](https://img.shields.io/badge/🤖_GET_ASSISTANT-6A82FB?style=for-the-badge&logoColor=white)](https://share.google/XehRDG8gmeojqwhOF)
+[![Get Assistant](https://img.shields.io/badge/🤖_GET_ASSISTANT-6A82FB?style=for-the-badge&logoColor=white)](https://share.google/C11TNJgRjXlDeqGhj)
 
 </div>
 
@@ -93,7 +93,7 @@ If you have uploaded documents for RAG, the backend first embeds the text using 
 
 ### ⚙️ Need a detailed configuration guide?
 
-[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-FC5C7D?style=for-the-badge&logoColor=white)](https://share.google/XehRDG8gmeojqwhOF)
+[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-FC5C7D?style=for-the-badge&logoColor=white)](https://share.google/C11TNJgRjXlDeqGhj)
 
 </div>
 
@@ -146,7 +146,7 @@ Please read our `CONTRIBUTING.md` for detailed coding standards and testing requ
 
 ### 🚀 Start your AI journey today
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-FFB300?style=for-the-badge&logoColor=black)](https://share.google/XehRDG8gmeojqwhOF)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-FFB300?style=for-the-badge&logoColor=black)](https://share.google/C11TNJgRjXlDeqGhj)
 
 <sub>Crafted with precision and ❤️ by the Open LLM Assistant community</sub>
 
